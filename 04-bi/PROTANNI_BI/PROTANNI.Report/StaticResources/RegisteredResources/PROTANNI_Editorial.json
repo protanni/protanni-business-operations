@@ -1,0 +1,40 @@
+{
+  "name": "PROTANNI_Editorial",
+  "dataColors": [
+    "#41695A",
+    "#8AAB97",
+    "#B88753",
+    "#7D9288",
+    "#A1A7B8",
+    "#AD655D",
+    "#D6C1A3"
+  ],
+  "background": "#F6F4EE",
+  "foreground": "#25332F",
+  "tableAccent": "#41695A",
+  "good": "#41695A",
+  "neutral": "#B88753",
+  "bad": "#AD655D",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13,
+      "color": "#25332F"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#25332F"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#697571"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#253B37"
+    }
+  }
+}

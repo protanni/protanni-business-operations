@@ -1,0 +1,74 @@
+{
+  "status": "static checks passed; Power BI Desktop open, M refresh, DAX engine, and visual rendering still require validation",
+  "source_git_blob": "9026b05b5613061f4e356aa396ad87d12ad37837",
+  "source_tables": 12,
+  "source_records": 4825,
+  "model_tables": 18,
+  "staging_queries": 12,
+  "relationships": 26,
+  "measures": 42,
+  "report_pages": [
+    [
+      "Executive Overview",
+      15
+    ],
+    [
+      "Acquisition & Activation",
+      14
+    ],
+    [
+      "Engagement & Retention",
+      14
+    ],
+    [
+      "Revenue & Conversion",
+      14
+    ],
+    [
+      "Performance Review",
+      12
+    ]
+  ],
+  "visuals": 69,
+  "microsoft_metadata_and_page_schema_validations": 10,
+  "phase1_sql_benchmark_assertions": 16,
+  "expected_metrics_full_window_no_filters": {
+    "Qualified Visits": 300,
+    "Attributed Signups": 80,
+    "Signups": 80,
+    "Onboarded Users": 66,
+    "Activated Users": 51,
+    "Median Time to Value (h)": 35.0,
+    "Trial Users": 25,
+    "Paid Users": 12,
+    "Observed Churned Users": 1,
+    "D7 Eligible Users": 80,
+    "D7 Retained Users": 45,
+    "D30 Eligible Users": 80,
+    "D30 Retained Users": 44,
+    "WCVU - Last Full Week": 5,
+    "Highest weekly WCVU": 25,
+    "Routine Adopters (activated)": 33,
+    "AI Adopters (activated)": 21,
+    "Avg Core Days per WCVU": 1.46,
+    "MRR USD": 90.0,
+    "New MRR USD": 0,
+    "Active Paid Subscribers": 11,
+    "ARPU USD": 8.181818181818182,
+    "Visitor to Signup %": 0.26666666666666666,
+    "Onboarding Completion %": 0.825,
+    "Activation Rate %": 0.6375,
+    "Trial Start Rate %": 0.49019607843137253,
+    "Trial to Paid %": 0.48,
+    "Observed Churn %": 0.08333333333333333,
+    "D7 Retention %": 0.5625,
+    "D30 Retention %": 0.55,
+    "Routine Adoption %": 0.6470588235294118,
+    "AI Adoption %": 0.4117647058823529
+  },
+  "limitations": [
+    "Validation recomputed expected metrics directly from the CSVs, not by executing the M or DAX engines.",
+    "Report/visual schema URLs could not be downloaded in this environment; their structures were checked against compatible documented examples and fields/bounds checked locally.",
+    "Power BI Desktop is not available in the execution environment; actual rendering and refresh are pending manual Desktop validation."
+  ]
+}
