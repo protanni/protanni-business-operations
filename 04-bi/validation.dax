@@ -1,0 +1,24 @@
+// Run in Power BI Desktop DAX Query View after first refresh.
+// Compare each value with QA_EXPECTED_RESULTS.json.
+EVALUATE
+ROW(
+    "Qualified visits", [Qualified Visits],
+    "Signups", [Signups],
+    "Onboarded", [Onboarded Users],
+    "Activated", [Activated Users],
+    "Activation rate", [Activation Rate %],
+    "Median time to value", [Median Time to Value (h)],
+    "Last full week WCVU", [WCVU - Last Full Week],
+    "D7 retention", [D7 Retention %],
+    "D30 retention", [D30 Retention %],
+    "Routine adoption", [Routine Adoption %],
+    "AI adoption", [AI Adoption %],
+    "Trial users", [Trial Users],
+    "Paid users", [Paid Users],
+    "Trial to paid", [Trial to Paid %],
+    "June MRR", [MRR USD],
+    "June new MRR", [New MRR USD],
+    "June active paid", [Active Paid Subscribers],
+    "June ARPU", [ARPU USD],
+    "Observed churn", [Observed Churn %]
+)

@@ -125,19 +125,25 @@ Selected synthetic results are included only to demonstrate analytical reasoning
 
 Current production-data gaps that remain relevant for later implementation include acquisition attribution, normalized product-event instrumentation, durable Today-path history, onboarding completion timestamps, explicit market geography, AI interaction tracking, and a normalized monetary source for MRR/ARPU.
 
-### Next — Phase 2: BI & Modeling
+### Phase 2 — BI & Modeling — In Progress
 
-The next phase turns the Data Foundation into management decision support:
+**Checkpoint:** BI v0.2 — 23 Dec 2026 (Week 3)
 
-1. PL-300 — Prepare data.
-2. PL-300 — Model data.
-3. Build Power BI performance-management dashboard v1.
-4. Document dashboard decisions and KPI logic.
-5. Build driver-based commercial forecast.
-6. Build the operating budget / financial model, including contractor and hiring scenarios.
-7. Write the executive business case and scenario memo.
-8. Publish the Phase 2 release.
+The frozen Phase 1 synthetic fixture has been translated into an editable Power BI Project: 12 staged sources, 18 semantic tables, 26 relationships, 42 explicit DAX measures, and five decision-focused report pages. The project owner confirmed successful opening, visual inspection, refresh, and an initial headline KPI check in Power BI Desktop. It uses no production connection.
 
+The report connects acquisition and activation, weekly core value, mature retention cohorts, subscription conversion, normalized revenue, and a scenario-based performance review. Illustrative planning benchmarks are not approved operating targets.
+
+- [Power BI checkpoint and open instructions](./04-bi/README.md)
+- [Editable Power BI project](./04-bi/PROTANNI_BI/PROTANNI.pbip)
+- [Dashboard decision documentation](./04-bi/dashboard-documentation.md)
+- [Performance scorecard and WBR framework](./04-bi/performance-management.md)
+- [Model and metrics](./04-bi/model-and-metrics.md)
+- [Validation record](./04-bi/desktop-validation.md)
+- [Portfolio screenshot checklist](./04-bi/screenshots/README.md) (actual images pending)
+
+**Remaining Week 3:** detailed DAX and slicer UAT, real screenshots, Microsoft Learn PL-300 study evidence. Power BI Service publication is deferred; the Desktop project is independent of it.
+
+**Next, Week 4:** driver-based commercial forecast, operating budget and resource-allocation scenarios, and executive business case with sensitivity/risks. The Phase 2 release is not complete. PL-300 exam payment remains gated on demonstrated study readiness.
 
 ---
 
