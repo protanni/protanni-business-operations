@@ -143,7 +143,17 @@ The report connects acquisition and activation, weekly core value, mature retent
 
 **Remaining Week 3:** detailed DAX and slicer UAT, real screenshots, Microsoft Learn PL-300 study evidence. Power BI Service publication is deferred; the Desktop project is independent of it.
 
-**Next, Week 4:** driver-based commercial forecast, operating budget and resource-allocation scenarios, and executive business case with sensitivity/risks. The Phase 2 release is not complete. PL-300 exam payment remains gated on demonstrated study readiness.
+**Week 4 — financial planning checkpoint (developed):** The 12-month forecast uses the Phase 1 synthetic fixture as a reference and three hypothetical demand cases. The operating model reconciles those cases, adds direct costs, acquisition, contractor/hiring choices, unit economics and cash-flow planning. The budget review preserves an illustrative Base snapshot and compares reported actuals with matched periods. The executive decision memo isolates hiring cost at unchanged demand; none of the prices, balances or modeled outcomes is actual or approved.
+
+- [Commercial forecast and methodology](./05-forecasting/README.md)
+- [Operating model, budget review and methodology](./06-financial-model/README.md)
+- [Executive business case](./06-financial-model/business-case.md)
+- [Executive analysis and budget review](./06-financial-model/executive-analysis.md)
+- [Phase 2 integrated checkpoint and acceptance checklist](./11-project-management/phase-2-checkpoint.md)
+
+The three scenario models passed automated reconciliation and reopened-file checks. Excel desktop acceptance, actual BI screenshots, full DAX/slicer UAT, HP LIFE Finance and PL-300 learning evidence, and sponsor approval are still open. PL-300 payment is deferred until two recent practice scores meet the planned 80% threshold. This checkpoint is not a completed Phase 2 release.
+
+**Next, Phase 3:** draft ICP, positioning, GTM motion, funnel and strategic operating priorities while owner-only Phase 2 validation remains pending; do not execute launch or commit spend from hypothetical inputs.
 
 ---
 
